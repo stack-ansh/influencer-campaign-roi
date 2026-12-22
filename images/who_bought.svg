@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Segoe UI,Arial,sans-serif">
+<rect width="760" height="300" fill="#fff"/>
+<text x="24" y="36" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Campaign buyers vs other Fitness Cardio customers</text>
+<rect x="24" y="54" width="12" height="12" fill="#1f6feb"/>
+<text x="42" y="65" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Campaign buyers</text>
+<rect x="170" y="54" width="12" height="12" fill="#afb8c1"/>
+<text x="188" y="65" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Other customers</text>
+<text x="24" y="118" font-size="15" fill="#1f2328" text-anchor="start" font-weight="400">Aged under 31</text>
+<rect x="190" y="92" width="432" height="20" fill="#1f6feb"/>
+<text x="630" y="107" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">54%</text>
+<rect x="190" y="116" width="48" height="20" fill="#afb8c1"/>
+<text x="246" y="131" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">6%</text>
+<text x="24" y="184" font-size="15" fill="#1f2328" text-anchor="start" font-weight="400">New customers</text>
+<rect x="190" y="158" width="184" height="20" fill="#1f6feb"/>
+<text x="382" y="173" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">23%</text>
+<rect x="190" y="182" width="16" height="20" fill="#afb8c1"/>
+<text x="214" y="197" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">2%</text>
+<text x="24" y="250" font-size="15" fill="#1f2328" text-anchor="start" font-weight="400">Gen Z (23 or under)</text>
+<rect x="190" y="224" width="93.6" height="20" fill="#1f6feb"/>
+<text x="291.6" y="239" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">11.7%</text>
+<rect x="190" y="248" width="8.8" height="20" fill="#afb8c1"/>
+<text x="206.8" y="263" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">1.1%</text>
+</svg>
